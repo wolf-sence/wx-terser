@@ -1,0 +1,31 @@
+{
+  "name": "wx-terser",
+  "version": "0.1.0",
+  "type": "module",
+  "main": "lib/index.cjs",
+  "module": "lib/index.js",
+  "types": "lib/index.d.ts",
+  "bin": {
+    "wx-terser": "lib/index.cjs"
+  },
+  "files": [
+    "lib"
+  ],
+  "scripts": {
+    "dev": "ts-node index.ts",
+    "build": "tsdown",
+    "prepublishOnly": "npm run build"
+  },
+  "dependencies": {
+    "esbuild": "^0.25.10",
+    "fs-extra": "^11.3.2",
+    "glob": "^11.0.3"
+  },
+  "devDependencies": {
+    "@types/fs-extra": "^11.0.4",
+    "@types/node": "^22.18.8",
+    "ts-node": "^10.9.2",
+    "tsdown": "^0.12.9",
+    "typescript": "^5.9.3"
+  }
+}
