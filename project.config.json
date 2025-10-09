@@ -1,0 +1,293 @@
+{
+  "description": "项目配置文件，详见文档：https://developers.weixin.qq.com/miniprogram/dev/devtools/projectconfig.html",
+  "setting": {
+    "urlCheck": true,
+    "es6": true,
+    "enhance": true,
+    "postcss": true,
+    "preloadBackgroundData": false,
+    "minify": true,
+    "minified": true,
+    "newFeature": true,
+    "coverView": true,
+    "nodeModules": true,
+    "autoAudits": false,
+    "showShadowRootInWxmlPanel": true,
+    "scopeDataCheck": false,
+    "uglifyFileName": true,
+    "checkInvalidKey": true,
+    "checkSiteMap": false,
+    "uploadWithSourceMap": true,
+    "compileHotReLoad": false,
+    "useMultiFrameRuntime": true,
+    "babelSetting": {
+      "ignore": [],
+      "disablePlugins": [],
+      "outputPath": ""
+    },
+    "useIsolateContext": false,
+    "userConfirmedBundleSwitch": false,
+    "packNpmManually": false,
+    "packNpmRelationList": [],
+    "minifyWXSS": true,
+    "disableUseStrict": false,
+    "showES6CompileOption": false,
+    "useCompilerPlugins": false,
+    "minifyWXML": true,
+    "lazyloadPlaceholderEnable": false,
+    "ignoreUploadUnusedFiles": true,
+    "useStaticServer": true,
+    "scriptsEnable": true,
+    "remoteDebugLogEnable": false,
+    "prefetch": false,
+    "condition": false,
+    "compileWorklet": false,
+    "localPlugins": false,
+    "swc": false,
+    "disableSWC": true
+  },
+  "compileType": "miniprogram",
+  "qqappid": "1109561335",
+  "miniprogramRoot": "example/main/",
+  "simulatorType": "wechat",
+  "simulatorPluginLibVersion": {},
+  "srcMiniprogramRoot": "example/main/",
+  "editorSetting": {
+    "tabIndent": "insertSpaces",
+    "tabSize": 2
+  },
+  "condition": {
+    "miniprogram": {
+      "list": [
+        {
+          "name": "团队文件",
+          "pathName": "pages/minicode/minicode",
+          "query": "scene=wxApbALffn4QAe50eK",
+          "scene": 1047
+        },
+        {
+          "name": "保存成功",
+          "pathName": "pages/selectSuccess/selectSuccess",
+          "query": "path=sdfasdfa",
+          "scene": "1008"
+        },
+        {
+          "name": "授权",
+          "pathName": "pages/authorize/authorize",
+          "query": "",
+          "scene": "1047"
+        },
+        {
+          "name": "文档",
+          "pathName": "pages/tabBars/teams/teams",
+          "query": "",
+          "scene": "1001"
+        },
+        {
+          "name": "选择文件夹",
+          "pathName": "pages/select/select",
+          "query": "aimFile={\"fid\":\"10941412681\",\"gid\":58686537,\"pid\":0,\"fname\":\"%E6%89%93%E5%BC%80APP.xls\",\"ftype\":\"file\"}&opttype=save",
+          "scene": "1047"
+        },
+        {
+          "name": "share",
+          "pathName": "pages/share/share",
+          "query": "sid=s5lqk9l&fname=41.xls",
+          "scene": 1008
+        },
+        {
+          "name": "扫二维码登录pc",
+          "pathName": "pages/qrcodeVerify/qrcodeVerify",
+          "query": "scene=AO90sKyPqSIfal4O",
+          "scene": 1011
+        },
+        {
+          "name": "shareType",
+          "pathName": "pages/shareType/shareType",
+          "query": "sid=s5lqk9l&fname=1.doc",
+          "scene": "1008"
+        },
+        {
+          "name": "反馈",
+          "pathName": "pages/feedback/feedback",
+          "query": "",
+          "scene": "1001"
+        },
+        {
+          "name": "测试页面通讯",
+          "pathName": "pages/openWin/openWin",
+          "query": "url=https://account.wps.cn/test/serviceworker",
+          "scene": "1047"
+        },
+        {
+          "name": "搜索",
+          "pathName": "pages/search/search",
+          "query": "",
+          "scene": "1011"
+        },
+        {
+          "name": "调用小程序",
+          "pathName": "pages/tabBars/recent/recent",
+          "query": "fid=11208662971&fname=1.doc",
+          "scene": "1037",
+          "referrerInfo": {
+            "appId": "wxe66629a225dbd0ef",
+            "extraData": "{}"
+          }
+        },
+        {
+          "name": "客服消息",
+          "pathName": "pages/contact/contact",
+          "query": ""
+        },
+        {
+          "name": "预览",
+          "pathName": "pages/preview/preview",
+          "query": "fid=24806646165&fname=%E5%AE%B6%E5%BA%AD%E6%94%B6%E6%94%AF%E8%AE%B0%E5%BD%95%E8%A1%A8.xlsx",
+          "scene": null
+        },
+        {
+          "name": "跳转到其他小程序",
+          "pathName": "pages/thirdParty/gotoMiniprogram/gotoMiniprogram",
+          "query": "target=zuowenbangshou",
+          "scene": null
+        },
+        {
+          "name": "协作链接访问",
+          "pathName": "pages/shareEditRedirect/shareEditRedirect",
+          "query": "leid=e2lhcil&fname=未命名文件(1).pom&sharer=陈仁纯13798955555",
+          "scene": null
+        },
+        {
+          "name": "创建共享团队指引",
+          "pathName": "pages/tips/createSharedFolder/createSharedFolder",
+          "query": "",
+          "scene": null
+        },
+        {
+          "name": "会议文件选择器",
+          "pathName": "pages/tabFileSelect/tabFileSelect",
+          "query": "operate=externSelectFileShowWXFile&pageCb=selectFileCallBack&ftypeFilter=[\"doc\",\"ppt\",\"xls\",\"pdf\",\"wdoc\",\"wxls\",\"wppt\"]",
+          "scene": null
+        },
+        {
+          "name": "新分享",
+          "pathName": "pages/shareMain/shareMain",
+          "query": "sid=&fname=11111.docx&fid=2001088744&ftype=file&fsrc=%E5%85%A8%E9%83%A8%E6%96%87%E6%A1%A3&from_=filelist",
+          "scene": null
+        },
+        {
+          "name": "邀请加入团队",
+          "pathName": "pages/invateteam/invateteam",
+          "query": "fname=hugo_corp的团队&groupid=2000106703&mode=receive&key=g7qrea0&corpid=500657956companyName=hugo通天塔",
+          "scene": null
+        },
+        {
+          "name": "邀请加入共享文件夹",
+          "pathName": "pages/invateteam/invateteam",
+          "query": "fname=新建共享文件夹&groupid=2000054849&mode=receive&key=gco5z0v&f=103",
+          "scene": null
+        },
+        {
+          "name": "pages/spaceFull/spaceFull",
+          "pathName": "pages/spaceFull/spaceFull",
+          "query": "type=group",
+          "scene": null
+        },
+        {
+          "name": "pages/tips/createfile/createfile",
+          "pathName": "pages/tips/createfile/createfile",
+          "query": "",
+          "scene": null
+        },
+        {
+          "name": "pages/tips/cooperateInvite/cooperateInvite",
+          "pathName": "pages/tips/cooperateInvite/cooperateInvite",
+          "query": "",
+          "scene": null
+        },
+        {
+          "name": "pages/tips/cooperate/cooperate",
+          "pathName": "pages/tips/cooperate/cooperate",
+          "query": "",
+          "scene": null
+        },
+        {
+          "name": "pages/member/member",
+          "pathName": "pages/member/member",
+          "query": "",
+          "scene": null
+        },
+        {
+          "name": "pages/teamInfo/teamInfo",
+          "pathName": "pages/teamInfo/teamInfo",
+          "query": "",
+          "scene": null
+        },
+        {
+          "name": "pages/subpage/wechatFolderCreate/wechatFolderCreate",
+          "pathName": "pages/subpage/wechatFolderCreate/wechatFolderCreate",
+          "query": "",
+          "scene": null
+        },
+        {
+          "name": "pages/register/register",
+          "pathName": "pages/register/register",
+          "query": "",
+          "scene": null
+        },
+        {
+          "name": "pages/teamInfo/teamInfo",
+          "pathName": "pages/teamInfo/teamInfo",
+          "query": "category=&pid=0&gid=2100052293&fid=100000369030&groupType=linkfolder&fname=%E5%85%B1%E4%BA%AB%E6%96%87%E4%BB%B6%E5%A4%B9111&entrance=mylist",
+          "scene": null
+        },
+        {
+          "name": "app调用小程序",
+          "pathName": "pages/importWechatFile/importWechatFile",
+          "query": "userId=250004330&form=transferFile",
+          "scene": 1069,
+          "referrerInfo": {}
+        },
+        {
+          "name": "公众号素材打开",
+          "pathName": "pages/navigate/navigate",
+          "query": "",
+          "scene": 1173,
+          "referrerInfo": {
+            "materials": [
+              {
+                "type": "text/html",
+                "path": "https://mp.weixin.qq.com/s/qR0LPGhMw8HyOENRF4b14w",
+                "name": "",
+                "size": 0
+              }
+            ]
+          }
+        },
+        {
+          "name": "成员首次进入共享文件夹",
+          "pathName": "pages/teamInfo/teamInfo",
+          "query": "category=&pid=0&gid=2100531171&fid=100004727503&groupType=linkfolder&fname=%E7%A9%BA%E7%9A%84&entrance=mylist&isfirst=true",
+          "scene": null
+        },
+        {
+          "name": "test",
+          "pathName": "pages/squareShare/squareShare",
+          "query": "tid=10027",
+          "scene": ""
+        }
+      ]
+    }
+  },
+  "packOptions": {
+    "ignore": [],
+    "include": []
+  },
+  "libVersion": "3.6.4",
+  "appid": "wx5b97b0686831c076",
+  "projectname": "wxminiprogram",
+  "scripts": {
+    "beforeCompile": "npm run lint"
+  }
+}

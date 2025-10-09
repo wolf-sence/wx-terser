@@ -2,7 +2,7 @@
 import { defineConfig } from 'tsdown';
 
 export default defineConfig({
-  entry: ['index.ts'],  // 入口文件，可以多个
+  entry: ['src/index.ts', 'src/cli.ts'],  // 入口文件，可以多个
   outDir: 'lib',
   format: ['esm', 'cjs'],    // 输出格式：ESM + CJS
   dts: true,                 // 生成类型声明
