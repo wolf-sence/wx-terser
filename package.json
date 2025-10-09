@@ -1,0 +1,41 @@
+{
+  "name": "wx-minify",
+  "version": "0.0.1-dev.1",
+  "type": "module",
+  "main": "lib/index.cjs",
+  "module": "lib/index.js",
+  "types": "lib/index.d.ts",
+  "bin": {
+    "wx-minify": "lib/cli.cjs"
+  },
+  "files": [
+    "lib"
+  ],
+  "scripts": {
+    "dev": "ts-node src/index.ts",
+    "build": "tsdown",
+    "prepublishOnly": "npm run build"
+  },
+  "publishConfig": {
+    "registry": "https://registry.npmjs.org/"
+  },
+  "dependencies": {
+    "css-select": "^5.1.0",
+    "cssnano": "^6.0.1",
+    "esbuild": "^0.25.10",
+    "fs-extra": "^11.3.2",
+    "glob": "^11.0.3",
+    "html-minifier-terser": "^7.2.0",
+    "htmlparser2": "^9.1.0",
+    "postcss": "^8.4.47",
+    "postcss-selector-parser": "^7.1.0"
+  },
+  "devDependencies": {
+    "@types/fs-extra": "^11.0.4",
+    "@types/html-minifier-terser": "^7.0.2",
+    "@types/node": "^22.18.8",
+    "ts-node": "^10.9.2",
+    "tsdown": "^0.12.9",
+    "typescript": "^5.9.3"
+  }
+}
