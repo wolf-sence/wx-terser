@@ -1,6 +1,6 @@
 {
-  "name": "wx-terser",
-  "version": "0.1.0",
+  "name": "wx-minify",
+  "version": "0.0.1-dev",
   "type": "module",
   "main": "lib/index.cjs",
   "module": "lib/index.js",
@@ -15,6 +15,9 @@
     "dev": "ts-node src/index.ts",
     "build": "tsdown",
     "prepublishOnly": "npm run build"
+  },
+  "publishConfig": {
+    "registry": "https://registry.npmjs.org/"
   },
   "dependencies": {
     "css-select": "^5.1.0",

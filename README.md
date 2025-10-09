@@ -1,4 +1,4 @@
-## wx-minify / wx-terser
+## wx-minify
 一个用于压缩微信小程序体积的工具，支持 JS、WXML、WXSS 的压缩；提供命令行与程序化两种使用方式。
 
 ### 功能概述
@@ -9,7 +9,7 @@
 
 ### 安装
 ```
-npm i wx-terser
+npm i wx-minify
 ```
 
 ### 使用方式一：命令行
@@ -21,7 +21,7 @@ npx wx-minify --root=example/main --out=example/dist
 
 ### 使用方式二：程序化 API
 ```
-import { build } from 'wx-terser';
+import { build } from 'wx-minify';
 
 await build({
   root: 'example/main',

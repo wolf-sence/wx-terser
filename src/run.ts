@@ -109,7 +109,7 @@ async function copyOthers(rootPath: string, distRoot: string) {
 }
 
 export async function run(opts: ConfigOptions = {}) {
-  const useCssTerser = opts.useCssTerser ?? true;
+  const useCssTerser = opts.useCssTerser ?? false;
   const useBlankTerser = opts.useBlankTerser ?? false;
   const skinCssPath = opts.skinCssPath ?? [];
   const skipJsPath = opts.skipJsPath ?? [];
