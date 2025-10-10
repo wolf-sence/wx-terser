@@ -30,6 +30,3 @@ export function toDistPath(root: string, target: string, outRoot: string) {
 export async function ensureEmptyDir(dir: string) {
   await fse.emptyDir(dir);
 }
-
-
-// console.log('---', findFiles('**/*.js', { cwd: '/Users/dutny/code/wps/wxminiprogram'}))

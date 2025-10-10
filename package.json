@@ -5,6 +5,10 @@
   "main": "lib/index.cjs",
   "module": "lib/index.js",
   "types": "lib/index.d.ts",
+  "author": {
+    "name": "127px",
+    "url": "https://github.com/127px"
+  },
   "license": "MIT",
   "repository": "https://github.com/127px/wx-minify",
   "bugs": "https://github.com/127px/wx-minify/issues",

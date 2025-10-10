@@ -4,3 +4,5 @@ node_modules
 dist
 lib
 example/*
+AGENTS.md
+project.md
