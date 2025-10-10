@@ -1,10 +1,14 @@
 {
   "name": "wx-minify",
-  "version": "0.0.1-dev.1",
+  "version": "0.0.1",
   "type": "module",
   "main": "lib/index.cjs",
   "module": "lib/index.js",
   "types": "lib/index.d.ts",
+  "license": "MIT",
+  "repository": "https://github.com/127px/wx-minify",
+  "bugs": "https://github.com/127px/wx-minify/issues",
+  "homepage": "https://github.com/127px/wx-minify",
   "bin": {
     "wx-minify": "lib/cli.cjs"
   },

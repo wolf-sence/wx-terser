@@ -25,7 +25,13 @@ async function resolvePaths(opts: ConfigOptions) {
   }
   const projectConfigPath = path.resolve('.', 'project.config.json');
   const projectConfig = await readJSON<{ miniprogramRoot: string }>(projectConfigPath);
-  const rootPath = path.resolve(path.dirname(projectConfigPath), projectConfig.miniprogramRoot);
+  const { miniprogramRoot } = projectConfig;
+  if (miniprogramRoot.includes('dist')) {
+    throw new Error('miniprogramRoot路径请勿使用或者包含dist字符');
+  } else if (!miniprogramRoot) {
+    throw new Error('miniprogramRoot路径不能为空');
+  }
+  const rootPath = path.resolve(path.dirname(projectConfigPath), miniprogramRoot);
   const distRoot = opts.out ? path.resolve(opts.out) : path.resolve(path.dirname(rootPath), 'dist');
   return { rootPath, distRoot };
 }
@@ -38,6 +44,7 @@ async function processJs(rootPath: string, distRoot: string, skipJsPath: string[
     if (matchesAnyPrefix(rel, skipJsPath)) await copyJs(abs, out);
     else await minifyJs(abs, out);
   }
+  return jsFiles.length;
 }
 
 async function groupByDir(rootPath: string): Promise<GroupsByDir> {
@@ -106,6 +113,7 @@ async function copyOthers(rootPath: string, distRoot: string) {
     const abs = path.join(rootPath, rel);
     await copyFile(abs, toDistPath(rootPath, abs, distRoot));
   }
+  return others.length;
 }
 
 export async function run(opts: ConfigOptions = {}) {
@@ -118,9 +126,11 @@ export async function run(opts: ConfigOptions = {}) {
   await ensureEmptyDir(distRoot);
   log('rootPath:', rootPath, 'distRoot:', distRoot);
 
-  await processJs(rootPath, distRoot, skipJsPath);
+  const jsCount = await processJs(rootPath, distRoot, skipJsPath);
   const groups = await groupByDir(rootPath);
   await processTemplates(rootPath, distRoot, groups, useCssTerser, useBlankTerser, skinCssPath);
-  await copyOthers(rootPath, distRoot);
-  log('done');
+  const otherCount = await copyOthers(rootPath, distRoot);
+  log(`JS文件处理数量: ${jsCount}`);
+  log(`其他文件处理数量: ${otherCount}`);
+  log('处理完成，请修改project.config.json中的miniprogramRoot路径为dist路径，然后重新打开');
 }
